@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f6f5f0;
+    color: #141414;
+    font-family: Arial, sans-serif;
+}
+
+.ust-menu {
+    padding: 16px 24px;
+}
+
+.ust-menu a {
+    color: #a8a8a8;
+    text-decoration: none;
+    font-size: 13px;
+    margin-right: 16px;
+}
+
+.ust-menu a:hover,
+.ust-menu a.aktif {
+    color: #141414;
+}
+
+.ana-kapsayici {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 60px;
+}
+
+.ust-baslik {
+    font-family: Georgia, serif;
+    font-size: 46px;
+    font-weight: normal;
+    margin: 0 0 90px 0;
+}
+
+.logo-alani {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 130px;
+}
+
+.marka-baslik {
+    font-size: 42px;
+    font-weight: bold;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.marka-alt {
+    font-size: 14px;
+    color: #555555;
+    margin: 4px 0 0 2px;
+}
+
+.buton-grubu {
+    display: flex;
+    gap: 28px;
+}
+
+.menu-buton {
+    background-color: #d9d9d9;
+    color: #141414;
+    text-decoration: none;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    padding: 16px 32px;
+}
+
+.menu-buton:hover {
+    background-color: #c7c7c7;
+}

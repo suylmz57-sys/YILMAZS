@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f6f5f0;
+    color: #141414;
+    font-family: Arial, sans-serif;
+}
+
+.ust-menu {
+    padding: 16px 24px;
+}
+
+.ust-menu a {
+    color: #a8a8a8;
+    text-decoration: none;
+    font-size: 13px;
+    margin-right: 16px;
+}
+
+.ust-menu a:hover,
+.ust-menu a.aktif {
+    color: #141414;
+}
+
+.sayfa-kapsayici {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 60px;
+}
+
+.sayfa-baslik {
+    font-family: Georgia, serif;
+    font-size: 46px;
+    font-weight: normal;
+    margin: 0 0 50px 0;
+}
+
+.galeri {
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+}
+
+.proje-kart {
+    width: 230px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.proje-kart img {
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    display: block;
+    background-color: #dcdad3;
+}
+
+.proje-yazi {
+    font-size: 11px;
+    color: #222222;
+    padding: 6px 4px;
+    margin: 0;
+}

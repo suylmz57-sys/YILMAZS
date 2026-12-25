@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f6f5f0;
+    color: #141414;
+    font-family: Arial, sans-serif;
+}
+
+.ust-menu {
+    padding: 16px 24px;
+}
+
+.ust-menu a {
+    color: #a8a8a8;
+    text-decoration: none;
+    font-size: 13px;
+    margin-right: 16px;
+}
+
+.ust-menu a:hover,
+.ust-menu a.aktif {
+    color: #141414;
+}
+
+.sayfa-kapsayici {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 60px;
+}
+
+.sayfa-baslik {
+    font-family: Georgia, serif;
+    font-size: 46px;
+    font-weight: normal;
+    margin: 0 0 60px 0;
+}
+
+.icerik-kutusu {
+    display: flex;
+    gap: 70px;
+    align-items: flex-start;
+}
+
+.sol-sutun {
+    flex: 1;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.sol-sutun p {
+    margin: 0;
+}
+
+.sag-sutun {
+    flex: 1;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+.alt-baslik {
+    font-size: 17px;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+}
+
+.liste {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.liste li {
+    margin-bottom: 8px;
+}
